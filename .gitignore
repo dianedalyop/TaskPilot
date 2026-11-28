@@ -1,0 +1,13 @@
+# .NET build outputs
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Environment secrets
+.env
+.env.*
+!.env.example
